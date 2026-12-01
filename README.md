@@ -1,3 +1,3 @@
 # project
-this is first
+this is my first project,
 author-mahmuda
